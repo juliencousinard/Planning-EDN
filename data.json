@@ -5301,6 +5301,34 @@
         "originalItemNum": 318,
         "dayCap": 2
       }
+    ],
+    "2026-11-23": [
+      {
+        "id": "S1_i1_o1",
+        "kind": "item",
+        "itemNum": 1,
+        "mode": "revision",
+        "idx": 0,
+        "idxKnown": false,
+        "phase": "S1",
+        "iso": "2026-11-23",
+        "overridden": false,
+        "originalItemNum": 1,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i2_o1",
+        "kind": "item",
+        "itemNum": 2,
+        "mode": "revision",
+        "idx": 1,
+        "idxKnown": false,
+        "phase": "S1",
+        "iso": "2026-11-23",
+        "overridden": false,
+        "originalItemNum": 2,
+        "dayCap": 2
+      }
     ]
   },
   "queueFreeze": {
@@ -5374,7 +5402,9 @@
       164,
       233,
       282,
-      318
+      318,
+      297,
+      234
     ],
     "S2": []
   },
@@ -5756,6 +5786,18 @@
       "r": 0,
       "l": 0,
       "f": 0,
+      "s": 1
+    },
+    "2026-11-21": {
+      "r": 1,
+      "l": 2,
+      "f": 1,
+      "s": 1
+    },
+    "2026-11-22": {
+      "r": 1,
+      "l": 2,
+      "f": 1,
       "s": 1
     }
   },
