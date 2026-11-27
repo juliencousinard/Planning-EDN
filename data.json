@@ -5534,9 +5534,11 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-11-27T10:06:36.288Z"
+    "updatedAt": "2026-11-27T10:08:03.586Z"
   },
-  "taskModeOverrides": {},
+  "taskModeOverrides": {
+    "S1_i320_o1": "revision"
+  },
   "dayMixes": {},
   "mixTemplates": {},
   "customTheme": {
@@ -5937,6 +5939,12 @@
       "s": 1
     },
     "2026-11-25": {
+      "r": 0,
+      "l": 0,
+      "f": 0,
+      "s": 1
+    },
+    "2026-11-26": {
       "r": 0,
       "l": 0,
       "f": 0,
