@@ -2699,7 +2699,9 @@
     "S1_i284_o1": true,
     "S1_i235_o1": true,
     "S1_i346_o1": true,
-    "S1_i345_o1": true
+    "S1_i345_o1": true,
+    "S1_i1_o1": true,
+    "S1_i2_o1": true
   },
   "checks": {
     "2026-09-20": {},
@@ -5536,7 +5538,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-11-28T19:06:50.233Z"
+    "updatedAt": "2026-11-29T09:40:40.051Z"
   },
   "taskModeOverrides": {
     "S1_i320_o1": "revision"
@@ -5957,6 +5959,12 @@
       "l": 0,
       "f": 0,
       "s": 1
+    },
+    "2026-11-28": {
+      "r": 1,
+      "l": 2,
+      "f": 1,
+      "s": 1
     }
   },
   "manualItems": {},
@@ -6019,6 +6027,18 @@
       "on": "2026-11-28",
       "planned": "2026-11-26",
       "itemNum": 345,
+      "mode": "revision"
+    },
+    "S1_i1_o1": {
+      "on": "2026-11-29",
+      "planned": "2026-11-23",
+      "itemNum": 1,
+      "mode": "revision"
+    },
+    "S1_i2_o1": {
+      "on": "2026-11-29",
+      "planned": "2026-11-23",
+      "itemNum": 2,
       "mode": "revision"
     }
   }
