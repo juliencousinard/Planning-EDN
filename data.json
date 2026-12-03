@@ -2702,7 +2702,8 @@
     "S1_i345_o1": true,
     "S1_i1_o1": true,
     "S1_i2_o1": true,
-    "S1_i283_o1": true
+    "S1_i283_o1": true,
+    "S1_i286_o1": true
   },
   "checks": {
     "2026-09-20": {},
@@ -5450,6 +5451,118 @@
         "originalItemNum": 346,
         "dayCap": 2
       }
+    ],
+    "2026-11-30": [
+      {
+        "id": "S1_i284_o1",
+        "kind": "item",
+        "itemNum": 284,
+        "mode": "revision",
+        "idx": 76,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-11-30",
+        "overridden": false,
+        "originalItemNum": 284,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i236_o1",
+        "kind": "item",
+        "itemNum": 236,
+        "mode": "revision",
+        "idx": 79,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-11-30",
+        "overridden": false,
+        "originalItemNum": 236,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-01": [
+      {
+        "id": "S1_i285_o1",
+        "kind": "item",
+        "itemNum": 285,
+        "mode": "revision",
+        "idx": 80,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-01",
+        "overridden": false,
+        "originalItemNum": 285,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i329_o1",
+        "kind": "item",
+        "itemNum": 329,
+        "mode": "revision",
+        "idx": 81,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-01",
+        "overridden": false,
+        "originalItemNum": 329,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-02": [
+      {
+        "id": "S1_i364_o1",
+        "kind": "item",
+        "itemNum": 364,
+        "mode": "revision",
+        "idx": 82,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-02",
+        "overridden": false,
+        "originalItemNum": 364,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i237_o1",
+        "kind": "item",
+        "itemNum": 237,
+        "mode": "revision",
+        "idx": 83,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-02",
+        "overridden": false,
+        "originalItemNum": 237,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-03": [
+      {
+        "id": "S1_i286_o1",
+        "kind": "item",
+        "itemNum": 286,
+        "mode": "revision",
+        "idx": 84,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-03",
+        "overridden": false,
+        "originalItemNum": 286,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i238_o1",
+        "kind": "item",
+        "itemNum": 238,
+        "mode": "revision",
+        "idx": 85,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-03",
+        "overridden": false,
+        "originalItemNum": 238,
+        "dayCap": 2
+      }
     ]
   },
   "queueFreeze": {
@@ -5533,13 +5646,21 @@
       284,
       320,
       346,
-      236
+      236,
+      285,
+      329,
+      364,
+      237,
+      286,
+      238,
+      287,
+      239
     ],
     "S2": []
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-11-29T13:39:12.604Z"
+    "updatedAt": "2026-12-03T21:34:59.742Z"
   },
   "taskModeOverrides": {
     "S1_i320_o1": "revision"
@@ -6046,6 +6167,12 @@
       "on": "2026-11-29",
       "planned": "2026-11-25",
       "itemNum": 283,
+      "mode": "revision"
+    },
+    "S1_i286_o1": {
+      "on": "2026-12-03",
+      "planned": "2026-12-03",
+      "itemNum": 286,
       "mode": "revision"
     }
   }
