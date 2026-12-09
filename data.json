@@ -2891,6 +2891,9 @@
     "2026-11-08": {
       "type": "repos",
       "label": "Edimbourg 8"
+    },
+    "2026-12-10": {
+      "type": "repos"
     }
   },
   "itemOverrides": {},
@@ -5629,6 +5632,7 @@
         "itemNum": 287,
         "mode": "revision",
         "idx": 86,
+        "idxKnown": true,
         "phase": "S1",
         "iso": "2026-12-04",
         "overridden": false,
@@ -5641,10 +5645,39 @@
         "itemNum": 239,
         "mode": "revision",
         "idx": 87,
+        "idxKnown": true,
         "phase": "S1",
         "iso": "2026-12-04",
         "overridden": false,
         "originalItemNum": 239,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-09": [
+      {
+        "id": "S1_i358_o1",
+        "kind": "item",
+        "itemNum": 358,
+        "mode": "revision",
+        "idx": 92,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-09",
+        "overridden": false,
+        "originalItemNum": 358,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i221_o2",
+        "kind": "item",
+        "itemNum": 221,
+        "mode": "entrainement",
+        "idx": 93,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-09",
+        "overridden": false,
+        "originalItemNum": 221,
         "dayCap": 2
       }
     ]
@@ -5742,13 +5775,14 @@
       288,
       339,
       289,
-      355
+      355,
+      358
     ],
     "S2": []
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-08T15:54:54.211Z"
+    "updatedAt": "2026-12-09T15:12:32.582Z"
   },
   "taskModeOverrides": {
     "S1_i320_o1": "revision"
@@ -6201,6 +6235,36 @@
       "s": 1
     },
     "2026-12-03": {
+      "r": 0,
+      "l": 0,
+      "f": 0,
+      "s": 1
+    },
+    "2026-12-04": {
+      "r": 0,
+      "l": 0,
+      "f": 0,
+      "s": 1
+    },
+    "2026-12-05": {
+      "r": 1,
+      "l": 2,
+      "f": 1,
+      "s": 1
+    },
+    "2026-12-06": {
+      "r": 1,
+      "l": 2,
+      "f": 1,
+      "s": 1
+    },
+    "2026-12-07": {
+      "r": 0,
+      "l": 0,
+      "f": 0,
+      "s": 1
+    },
+    "2026-12-08": {
       "r": 0,
       "l": 0,
       "f": 0,
