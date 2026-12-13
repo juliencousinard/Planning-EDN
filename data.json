@@ -2706,7 +2706,8 @@
     "S1_i286_o1": true,
     "S1_i287_o1": true,
     "S1_i355_o1": true,
-    "S1_i289_o1": true
+    "S1_i289_o1": true,
+    "S1_i358_o1": true
   },
   "checks": {
     "2026-09-20": {},
@@ -5812,7 +5813,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-13T16:28:54.308Z"
+    "updatedAt": "2026-12-13T21:43:00.753Z"
   },
   "taskModeOverrides": {
     "S1_i320_o1": "revision"
@@ -6415,6 +6416,12 @@
       "on": "2026-12-13",
       "planned": "2026-12-08",
       "itemNum": 289,
+      "mode": "revision"
+    },
+    "S1_i358_o1": {
+      "on": "2026-12-13",
+      "planned": "2026-12-09",
+      "itemNum": 358,
       "mode": "revision"
     }
   }
