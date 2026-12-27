@@ -2709,7 +2709,8 @@
     "S1_i289_o1": true,
     "S1_i358_o1": true,
     "S1_i288_o1": true,
-    "S1_i237_o1": true
+    "S1_i237_o1": true,
+    "S1_i236_o1": true
   },
   "checks": {
     "2026-09-20": {},
@@ -5716,67 +5717,14 @@
     ],
     "2026-12-14": [
       {
-        "id": "S1_i269_o2",
-        "kind": "item",
-        "itemNum": 269,
-        "mode": "entrainement",
-        "idx": 94,
-        "idxKnown": true,
-        "phase": "S1",
-        "iso": "2026-12-14",
-        "overridden": false,
-        "originalItemNum": 269,
-        "dayCap": 2
-      },
-      {
-        "id": "S1_i354_o2",
-        "kind": "item",
-        "itemNum": 354,
-        "mode": "entrainement",
-        "idx": 95,
-        "idxKnown": true,
-        "phase": "S1",
-        "iso": "2026-12-14",
-        "overridden": false,
-        "originalItemNum": 354,
-        "dayCap": 2
-      }
-    ],
-    "2026-12-15": [
-      {
-        "id": "S1_i212_o2",
-        "kind": "item",
-        "itemNum": 212,
-        "mode": "entrainement",
-        "idx": 96,
-        "phase": "S1",
-        "iso": "2026-12-15",
-        "overridden": false,
-        "originalItemNum": 212,
-        "dayCap": 2
-      },
-      {
-        "id": "S1_i257_o2",
-        "kind": "item",
-        "itemNum": 257,
-        "mode": "entrainement",
-        "idx": 97,
-        "phase": "S1",
-        "iso": "2026-12-15",
-        "overridden": false,
-        "originalItemNum": 257,
-        "dayCap": 2
-      }
-    ],
-    "2026-12-16": [
-      {
         "id": "S1_i361_o2",
         "kind": "item",
         "itemNum": 361,
         "mode": "entrainement",
         "idx": 98,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-16",
+        "iso": "2026-12-14",
         "overridden": false,
         "originalItemNum": 361,
         "dayCap": 2
@@ -5787,22 +5735,24 @@
         "itemNum": 47,
         "mode": "entrainement",
         "idx": 99,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-16",
+        "iso": "2026-12-14",
         "overridden": false,
         "originalItemNum": 47,
         "dayCap": 2
       }
     ],
-    "2026-12-17": [
+    "2026-12-15": [
       {
         "id": "S1_i222_o2",
         "kind": "item",
         "itemNum": 222,
         "mode": "entrainement",
         "idx": 100,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-17",
+        "iso": "2026-12-15",
         "overridden": false,
         "originalItemNum": 222,
         "dayCap": 2
@@ -5813,22 +5763,24 @@
         "itemNum": 356,
         "mode": "entrainement",
         "idx": 101,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-17",
+        "iso": "2026-12-15",
         "overridden": false,
         "originalItemNum": 356,
         "dayCap": 2
       }
     ],
-    "2026-12-18": [
+    "2026-12-16": [
       {
         "id": "S1_i271_o2",
         "kind": "item",
         "itemNum": 271,
         "mode": "entrainement",
         "idx": 102,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-18",
+        "iso": "2026-12-16",
         "overridden": false,
         "originalItemNum": 271,
         "dayCap": 2
@@ -5839,22 +5791,24 @@
         "itemNum": 213,
         "mode": "entrainement",
         "idx": 103,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-18",
+        "iso": "2026-12-16",
         "overridden": false,
         "originalItemNum": 213,
         "dayCap": 2
       }
     ],
-    "2026-12-21": [
+    "2026-12-17": [
       {
         "id": "S1_i258_o2",
         "kind": "item",
         "itemNum": 258,
         "mode": "entrainement",
         "idx": 104,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-21",
+        "iso": "2026-12-17",
         "overridden": false,
         "originalItemNum": 258,
         "dayCap": 2
@@ -5865,22 +5819,24 @@
         "itemNum": 362,
         "mode": "entrainement",
         "idx": 105,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-21",
+        "iso": "2026-12-17",
         "overridden": false,
         "originalItemNum": 362,
         "dayCap": 2
       }
     ],
-    "2026-12-22": [
+    "2026-12-18": [
       {
         "id": "S1_i48_o2",
         "kind": "item",
         "itemNum": 48,
         "mode": "entrainement",
         "idx": 106,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-22",
+        "iso": "2026-12-18",
         "overridden": false,
         "originalItemNum": 48,
         "dayCap": 2
@@ -5891,22 +5847,24 @@
         "itemNum": 223,
         "mode": "entrainement",
         "idx": 107,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-22",
+        "iso": "2026-12-18",
         "overridden": false,
         "originalItemNum": 223,
         "dayCap": 2
       }
     ],
-    "2026-12-23": [
+    "2026-12-21": [
       {
         "id": "S1_i357_o2",
         "kind": "item",
         "itemNum": 357,
         "mode": "entrainement",
         "idx": 108,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-23",
+        "iso": "2026-12-21",
         "overridden": false,
         "originalItemNum": 357,
         "dayCap": 2
@@ -5917,22 +5875,24 @@
         "itemNum": 272,
         "mode": "entrainement",
         "idx": 109,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-23",
+        "iso": "2026-12-21",
         "overridden": false,
         "originalItemNum": 272,
         "dayCap": 2
       }
     ],
-    "2026-12-24": [
+    "2026-12-22": [
       {
         "id": "S1_i214_o2",
         "kind": "item",
         "itemNum": 214,
         "mode": "entrainement",
         "idx": 110,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-24",
+        "iso": "2026-12-22",
         "overridden": false,
         "originalItemNum": 214,
         "dayCap": 2
@@ -5943,22 +5903,24 @@
         "itemNum": 259,
         "mode": "entrainement",
         "idx": 111,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-24",
+        "iso": "2026-12-22",
         "overridden": false,
         "originalItemNum": 259,
         "dayCap": 2
       }
     ],
-    "2026-12-25": [
+    "2026-12-23": [
       {
         "id": "S1_i363_o2",
         "kind": "item",
         "itemNum": 363,
         "mode": "entrainement",
         "idx": 112,
+        "idxKnown": true,
         "phase": "S1",
-        "iso": "2026-12-25",
+        "iso": "2026-12-23",
         "overridden": false,
         "originalItemNum": 363,
         "dayCap": 2
@@ -5969,10 +5931,67 @@
         "itemNum": 49,
         "mode": "entrainement",
         "idx": 113,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-23",
+        "overridden": false,
+        "originalItemNum": 49,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-24": [
+      {
+        "id": "S1_i224_o2",
+        "kind": "item",
+        "itemNum": 224,
+        "mode": "entrainement",
+        "idx": 114,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-24",
+        "overridden": false,
+        "originalItemNum": 224,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i273_o2",
+        "kind": "item",
+        "itemNum": 273,
+        "mode": "entrainement",
+        "idx": 115,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-24",
+        "overridden": false,
+        "originalItemNum": 273,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-25": [
+      {
+        "id": "S1_i215_o2",
+        "kind": "item",
+        "itemNum": 215,
+        "mode": "entrainement",
+        "idx": 116,
+        "idxKnown": true,
         "phase": "S1",
         "iso": "2026-12-25",
         "overridden": false,
-        "originalItemNum": 49,
+        "originalItemNum": 215,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i260_o2",
+        "kind": "item",
+        "itemNum": 260,
+        "mode": "entrainement",
+        "idx": 117,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-25",
+        "overridden": false,
+        "originalItemNum": 260,
         "dayCap": 2
       }
     ]
@@ -6077,7 +6096,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-26T16:44:36.455Z"
+    "updatedAt": "2026-12-27T16:51:50.288Z"
   },
   "taskModeOverrides": {
     "S1_i320_o1": "revision"
@@ -6788,6 +6807,12 @@
       "on": "2026-12-26",
       "planned": "2026-12-02",
       "itemNum": 237,
+      "mode": "revision"
+    },
+    "S1_i236_o1": {
+      "on": "2026-12-27",
+      "planned": "2026-11-30",
+      "itemNum": 236,
       "mode": "revision"
     }
   }
