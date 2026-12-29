@@ -5994,6 +5994,58 @@
         "originalItemNum": 260,
         "dayCap": 2
       }
+    ],
+    "2026-12-28": [
+      {
+        "id": "S1_i269_o2",
+        "kind": "item",
+        "itemNum": 269,
+        "mode": "entrainement",
+        "idx": 94,
+        "phase": "S1",
+        "iso": "2026-12-28",
+        "overridden": false,
+        "originalItemNum": 269,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i354_o2",
+        "kind": "item",
+        "itemNum": 354,
+        "mode": "entrainement",
+        "idx": 95,
+        "phase": "S1",
+        "iso": "2026-12-28",
+        "overridden": false,
+        "originalItemNum": 354,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-29": [
+      {
+        "id": "S1_i212_o2",
+        "kind": "item",
+        "itemNum": 212,
+        "mode": "entrainement",
+        "idx": 96,
+        "phase": "S1",
+        "iso": "2026-12-29",
+        "overridden": false,
+        "originalItemNum": 212,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i257_o2",
+        "kind": "item",
+        "itemNum": 257,
+        "mode": "entrainement",
+        "idx": 97,
+        "phase": "S1",
+        "iso": "2026-12-29",
+        "overridden": false,
+        "originalItemNum": 257,
+        "dayCap": 2
+      }
     ]
   },
   "queueFreeze": {
@@ -6096,7 +6148,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-27T16:51:50.288Z"
+    "updatedAt": "2026-12-29T12:32:38.496Z"
   },
   "taskModeOverrides": {
     "S1_i320_o1": "revision"
@@ -6681,6 +6733,24 @@
       "s": 1
     },
     "2026-12-25": {
+      "r": 0,
+      "l": 0,
+      "f": 0,
+      "s": 1
+    },
+    "2026-12-26": {
+      "r": 1,
+      "l": 2,
+      "f": 1,
+      "s": 1
+    },
+    "2026-12-27": {
+      "r": 1,
+      "l": 2,
+      "f": 1,
+      "s": 1
+    },
+    "2026-12-28": {
       "r": 0,
       "l": 0,
       "f": 0,
