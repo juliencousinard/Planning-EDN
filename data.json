@@ -2711,7 +2711,8 @@
     "S1_i288_o1": true,
     "S1_i237_o1": true,
     "S1_i236_o1": true,
-    "S1_i238_o1": true
+    "S1_i238_o1": true,
+    "S1_i339_o1": true
   },
   "checks": {
     "2026-09-20": {},
@@ -6051,6 +6052,58 @@
         "originalItemNum": 260,
         "dayCap": 2
       }
+    ],
+    "2026-12-30": [
+      {
+        "id": "S1_i269_o2",
+        "kind": "item",
+        "itemNum": 269,
+        "mode": "entrainement",
+        "idx": 94,
+        "phase": "S1",
+        "iso": "2026-12-30",
+        "overridden": false,
+        "originalItemNum": 269,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i354_o2",
+        "kind": "item",
+        "itemNum": 354,
+        "mode": "entrainement",
+        "idx": 95,
+        "phase": "S1",
+        "iso": "2026-12-30",
+        "overridden": false,
+        "originalItemNum": 354,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-31": [
+      {
+        "id": "S1_i212_o2",
+        "kind": "item",
+        "itemNum": 212,
+        "mode": "entrainement",
+        "idx": 96,
+        "phase": "S1",
+        "iso": "2026-12-31",
+        "overridden": false,
+        "originalItemNum": 212,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i257_o2",
+        "kind": "item",
+        "itemNum": 257,
+        "mode": "entrainement",
+        "idx": 97,
+        "phase": "S1",
+        "iso": "2026-12-31",
+        "overridden": false,
+        "originalItemNum": 257,
+        "dayCap": 2
+      }
     ]
   },
   "queueFreeze": {
@@ -6153,7 +6206,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-29T18:20:08.714Z"
+    "updatedAt": "2026-12-31T17:12:44.638Z"
   },
   "taskModeOverrides": {
     "S1_i320_o1": "revision"
@@ -6760,6 +6813,18 @@
       "l": 0,
       "f": 0,
       "s": 1
+    },
+    "2026-12-29": {
+      "r": 0,
+      "l": 0,
+      "f": 0,
+      "s": 1
+    },
+    "2026-12-30": {
+      "r": 0,
+      "l": 0,
+      "f": 0,
+      "s": 1
     }
   },
   "manualItems": {},
@@ -6894,6 +6959,12 @@
       "on": "2026-12-29",
       "planned": "2026-12-03",
       "itemNum": 238,
+      "mode": "revision"
+    },
+    "S1_i339_o1": {
+      "on": "2026-12-31",
+      "planned": "2026-12-07",
+      "itemNum": 339,
       "mode": "revision"
     }
   }
